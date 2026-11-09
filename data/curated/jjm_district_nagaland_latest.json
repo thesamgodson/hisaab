@@ -19,7 +19,7 @@
     "national_rank": 1,
     "district_name_hindi": "CHUMOUKEDIMA",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "KIPHIRE",
@@ -41,7 +41,7 @@
     "national_rank": 1,
     "district_name_hindi": "कीफिरे",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "WOKHA",
@@ -63,7 +63,7 @@
     "national_rank": 1,
     "district_name_hindi": "वोखा",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "TSEMINYU",
@@ -85,7 +85,7 @@
     "national_rank": 208,
     "district_name_hindi": "TSEMINYU",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "NIULAND",
@@ -107,7 +107,29 @@
     "national_rank": 225,
     "district_name_hindi": "NIULAND",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
+  },
+  {
+    "district": "DIMAPUR",
+    "state": "Nagaland",
+    "state_code": "265",
+    "fin_year": "cumulative",
+    "total_households": 36105,
+    "households_with_tap": 35945,
+    "tap_connections_provided": 35945,
+    "coverage_pct": 99.56,
+    "funds_released_lakhs": 0,
+    "funds_utilized_lakhs": 0,
+    "hh_as_of_2019": 63110,
+    "connections_pre_2019": 94,
+    "connections_2019_20": 1633,
+    "connections_2020_onwards": 16491,
+    "remaining_households": 160,
+    "district_rank": 230,
+    "national_rank": 230,
+    "district_name_hindi": "दिमापुर",
+    "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "MON",
@@ -125,11 +147,11 @@
     "connections_2019_20": 9,
     "connections_2020_onwards": 18397,
     "remaining_households": 360,
-    "district_rank": 235,
-    "national_rank": 235,
+    "district_rank": 236,
+    "national_rank": 236,
     "district_name_hindi": "मोन",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "LONGLENG",
@@ -147,33 +169,11 @@
     "connections_2019_20": 49,
     "connections_2020_onwards": 4679,
     "remaining_households": 83,
-    "district_rank": 236,
-    "national_rank": 236,
+    "district_rank": 237,
+    "national_rank": 237,
     "district_name_hindi": "लोंगलेंग",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
-  },
-  {
-    "district": "DIMAPUR",
-    "state": "Nagaland",
-    "state_code": "265",
-    "fin_year": "cumulative",
-    "total_households": 36105,
-    "households_with_tap": 35772,
-    "tap_connections_provided": 35772,
-    "coverage_pct": 99.08,
-    "funds_released_lakhs": 0,
-    "funds_utilized_lakhs": 0,
-    "hh_as_of_2019": 63110,
-    "connections_pre_2019": 94,
-    "connections_2019_20": 1633,
-    "connections_2020_onwards": 16491,
-    "remaining_households": 333,
-    "district_rank": 242,
-    "national_rank": 242,
-    "district_name_hindi": "दिमापुर",
-    "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "SHAMATOR",
@@ -195,7 +195,7 @@
     "national_rank": 311,
     "district_name_hindi": "SHAMATOR",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "PEREN",
@@ -213,11 +213,11 @@
     "connections_2019_20": 65,
     "connections_2020_onwards": 6404,
     "remaining_households": 521,
-    "district_rank": 318,
-    "national_rank": 318,
+    "district_rank": 319,
+    "national_rank": 319,
     "district_name_hindi": "पेरें",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "NOKLAK",
@@ -239,7 +239,7 @@
     "national_rank": 326,
     "district_name_hindi": "NOKLAK",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "PHEK",
@@ -257,11 +257,11 @@
     "connections_2019_20": 340,
     "connections_2020_onwards": 17695,
     "remaining_households": 1338,
-    "district_rank": 343,
-    "national_rank": 343,
+    "district_rank": 344,
+    "national_rank": 344,
     "district_name_hindi": "फेक",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "ZUNHEBOTO",
@@ -283,7 +283,7 @@
     "national_rank": 347,
     "district_name_hindi": "ज़ुन्हेबोटो",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "KOHIMA",
@@ -305,7 +305,7 @@
     "national_rank": 364,
     "district_name_hindi": "कोहिमा",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "TUENSANG",
@@ -327,7 +327,7 @@
     "national_rank": 401,
     "district_name_hindi": "टुएन्सांग",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "MOKOKCHUNG",
@@ -335,20 +335,20 @@
     "state_code": "262",
     "fin_year": "cumulative",
     "total_households": 38044,
-    "households_with_tap": 34361,
-    "tap_connections_provided": 34361,
-    "coverage_pct": 90.32,
+    "households_with_tap": 34644,
+    "tap_connections_provided": 34644,
+    "coverage_pct": 91.06,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 38617,
     "connections_pre_2019": 4183,
     "connections_2019_20": 57,
     "connections_2020_onwards": 12224,
-    "remaining_households": 3683,
-    "district_rank": 421,
-    "national_rank": 421,
+    "remaining_households": 3400,
+    "district_rank": 407,
+    "national_rank": 407,
     "district_name_hindi": "मोकोकचुंग",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   }
 ]

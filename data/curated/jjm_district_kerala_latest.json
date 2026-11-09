@@ -5,21 +5,21 @@
     "state_code": "600",
     "fin_year": "cumulative",
     "total_households": 609093,
-    "households_with_tap": 450415,
-    "tap_connections_provided": 450415,
-    "coverage_pct": 73.95,
+    "households_with_tap": 450456,
+    "tap_connections_provided": 450456,
+    "coverage_pct": 73.96,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 980190,
     "connections_pre_2019": 137499,
     "connections_2019_20": 10280,
     "connections_2020_onwards": 142906,
-    "remaining_households": 158678,
+    "remaining_households": 158637,
     "district_rank": 592,
     "national_rank": 592,
     "district_name_hindi": "कोल्लम",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "ALAPPUZHA",
@@ -37,11 +37,11 @@
     "connections_2019_20": 10065,
     "connections_2020_onwards": 113272,
     "remaining_households": 185057,
-    "district_rank": 645,
-    "national_rank": 646,
+    "district_rank": 646,
+    "national_rank": 647,
     "district_name_hindi": "अलाप्पुज्हा",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "ERNAKULAM",
@@ -49,8 +49,8 @@
     "state_code": "595",
     "fin_year": "cumulative",
     "total_households": 616973,
-    "households_with_tap": 409737,
-    "tap_connections_provided": 409737,
+    "households_with_tap": 409745,
+    "tap_connections_provided": 409745,
     "coverage_pct": 66.41,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
@@ -58,12 +58,12 @@
     "connections_pre_2019": 256529,
     "connections_2019_20": 8862,
     "connections_2020_onwards": 86334,
-    "remaining_households": 207236,
-    "district_rank": 645,
-    "national_rank": 645,
+    "remaining_households": 207228,
+    "district_rank": 646,
+    "national_rank": 646,
     "district_name_hindi": "एर्नाकुलम",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "THIRUVANANTHAPURAM",
@@ -71,21 +71,21 @@
     "state_code": "601",
     "fin_year": "cumulative",
     "total_households": 684304,
-    "households_with_tap": 452282,
-    "tap_connections_provided": 452282,
-    "coverage_pct": 66.09,
+    "households_with_tap": 452394,
+    "tap_connections_provided": 452394,
+    "coverage_pct": 66.11,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 680579,
     "connections_pre_2019": 159330,
     "connections_2019_20": 7482,
     "connections_2020_onwards": 116976,
-    "remaining_households": 232022,
+    "remaining_households": 231910,
     "district_rank": 650,
     "national_rank": 650,
     "district_name_hindi": "थिरुवानान्थापुरम",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "PALAKKAD",
@@ -93,21 +93,21 @@
     "state_code": "593",
     "fin_year": "cumulative",
     "total_households": 665293,
-    "households_with_tap": 396348,
-    "tap_connections_provided": 396348,
-    "coverage_pct": 59.58,
+    "households_with_tap": 396450,
+    "tap_connections_provided": 396450,
+    "coverage_pct": 59.59,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 798821,
     "connections_pre_2019": 139041,
     "connections_2019_20": 9846,
     "connections_2020_onwards": 129148,
-    "remaining_households": 268945,
+    "remaining_households": 268843,
     "district_rank": 672,
     "national_rank": 672,
     "district_name_hindi": "पलक्कड़",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "KANNUR",
@@ -115,8 +115,8 @@
     "state_code": "589",
     "fin_year": "cumulative",
     "total_households": 448003,
-    "households_with_tap": 256507,
-    "tap_connections_provided": 256507,
+    "households_with_tap": 256509,
+    "tap_connections_provided": 256509,
     "coverage_pct": 57.26,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
@@ -124,12 +124,12 @@
     "connections_pre_2019": 69789,
     "connections_2019_20": 10634,
     "connections_2020_onwards": 108073,
-    "remaining_households": 191496,
+    "remaining_households": 191494,
     "district_rank": 685,
     "national_rank": 685,
     "district_name_hindi": "कन्नूर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "THRISSUR",
@@ -151,7 +151,7 @@
     "national_rank": 704,
     "district_name_hindi": "थ्रिस्सुर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "PATHANAMTHITTA",
@@ -173,7 +173,7 @@
     "national_rank": 706,
     "district_name_hindi": "पथानाम्थित्ता",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "MALAPPURAM",
@@ -195,7 +195,7 @@
     "national_rank": 712,
     "district_name_hindi": "मलप्पुरम",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "KOTTAYAM",
@@ -203,21 +203,21 @@
     "state_code": "597",
     "fin_year": "cumulative",
     "total_households": 482790,
-    "households_with_tap": 230291,
-    "tap_connections_provided": 230291,
-    "coverage_pct": 47.7,
+    "households_with_tap": 230323,
+    "tap_connections_provided": 230323,
+    "coverage_pct": 47.71,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 886304,
     "connections_pre_2019": 101556,
     "connections_2019_20": 8388,
     "connections_2020_onwards": 60428,
-    "remaining_households": 252499,
+    "remaining_households": 252467,
     "district_rank": 713,
     "national_rank": 713,
     "district_name_hindi": "कोट्टायम",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "KOZHIKODE",
@@ -225,21 +225,21 @@
     "state_code": "591",
     "fin_year": "cumulative",
     "total_households": 517076,
-    "households_with_tap": 211816,
-    "tap_connections_provided": 211816,
-    "coverage_pct": 40.96,
+    "households_with_tap": 211819,
+    "tap_connections_provided": 211819,
+    "coverage_pct": 40.97,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 609549,
     "connections_pre_2019": 82443,
     "connections_2019_20": 3829,
     "connections_2020_onwards": 55676,
-    "remaining_households": 305260,
+    "remaining_households": 305257,
     "district_rank": 729,
     "national_rank": 729,
     "district_name_hindi": "कोज्हिकोड़े",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "WAYANAD",
@@ -261,7 +261,7 @@
     "national_rank": 733,
     "district_name_hindi": "वायानद",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "IDUKKI",
@@ -283,7 +283,7 @@
     "national_rank": 740,
     "district_name_hindi": "इदुक्की",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "KASARAGOD",
@@ -291,20 +291,20 @@
     "state_code": "588",
     "fin_year": "cumulative",
     "total_households": 254051,
-    "households_with_tap": 89439,
-    "tap_connections_provided": 89439,
-    "coverage_pct": 35.21,
+    "households_with_tap": 89468,
+    "tap_connections_provided": 89468,
+    "coverage_pct": 35.22,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 282760,
     "connections_pre_2019": 39423,
     "connections_2019_20": 718,
     "connections_2020_onwards": 21017,
-    "remaining_households": 164612,
+    "remaining_households": 164583,
     "district_rank": 743,
     "national_rank": 743,
     "district_name_hindi": "कासरगोड",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   }
 ]

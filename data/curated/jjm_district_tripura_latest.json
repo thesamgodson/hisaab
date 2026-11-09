@@ -15,11 +15,11 @@
     "connections_2019_20": 6861,
     "connections_2020_onwards": 49841,
     "remaining_households": 6338,
-    "district_rank": 368,
-    "national_rank": 368,
+    "district_rank": 369,
+    "national_rank": 369,
     "district_name_hindi": "वेस्ट त्रिपुरा",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "UNAKOTI",
@@ -41,7 +41,7 @@
     "national_rank": 436,
     "district_name_hindi": "UNAKOTI",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "KHOWAI",
@@ -63,7 +63,7 @@
     "national_rank": 465,
     "district_name_hindi": "KHOWAI",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "SEPAHIJALA",
@@ -71,21 +71,21 @@
     "state_code": "707",
     "fin_year": "cumulative",
     "total_households": 117040,
-    "households_with_tap": 102031,
-    "tap_connections_provided": 102031,
-    "coverage_pct": 87.18,
+    "households_with_tap": 102068,
+    "tap_connections_provided": 102068,
+    "coverage_pct": 87.21,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 124594,
     "connections_pre_2019": 2338,
     "connections_2019_20": 4825,
     "connections_2020_onwards": 37990,
-    "remaining_households": 15009,
-    "district_rank": 471,
-    "national_rank": 471,
+    "remaining_households": 14972,
+    "district_rank": 469,
+    "national_rank": 469,
     "district_name_hindi": "SEPAHIJALA",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "NORTH TRIPURA",
@@ -107,7 +107,7 @@
     "national_rank": 488,
     "district_name_hindi": "NORTH TRIPURA",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "GOMATI",
@@ -115,21 +115,21 @@
     "state_code": "709",
     "fin_year": "cumulative",
     "total_households": 107189,
-    "households_with_tap": 91437,
-    "tap_connections_provided": 91437,
-    "coverage_pct": 85.3,
+    "households_with_tap": 91445,
+    "tap_connections_provided": 91445,
+    "coverage_pct": 85.31,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 101508,
     "connections_pre_2019": 3597,
     "connections_2019_20": 4588,
     "connections_2020_onwards": 46362,
-    "remaining_households": 15752,
-    "district_rank": 493,
-    "national_rank": 493,
+    "remaining_households": 15744,
+    "district_rank": 492,
+    "national_rank": 492,
     "district_name_hindi": "GOMATI",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "SOUTH TRIPURA",
@@ -147,11 +147,11 @@
     "connections_2019_20": 4887,
     "connections_2020_onwards": 44010,
     "remaining_households": 17937,
-    "district_rank": 512,
-    "national_rank": 512,
+    "district_rank": 513,
+    "national_rank": 513,
     "district_name_hindi": "SOUTH TRIPURA",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   },
   {
     "district": "DHALAI",
@@ -173,6 +173,6 @@
     "national_rank": 524,
     "district_name_hindi": "DHALAI  ",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-02T01:04:30.447402+00:00"
+    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
   }
 ]
