@@ -15,11 +15,11 @@
     "connections_2019_20": 378,
     "connections_2020_onwards": 5358,
     "remaining_households": 112,
-    "district_rank": 234,
-    "national_rank": 234,
+    "district_rank": 235,
+    "national_rank": 235,
     "district_name_hindi": "लेह (लदाख)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
+    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
   },
   {
     "district": "KARGIL",
@@ -37,10 +37,10 @@
     "connections_2019_20": 172,
     "connections_2020_onwards": 5311,
     "remaining_households": 485,
-    "district_rank": 317,
-    "national_rank": 317,
+    "district_rank": 318,
+    "national_rank": 318,
     "district_name_hindi": "कारगिल",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-09T01:13:50.169936+00:00"
+    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
   }
 ]
