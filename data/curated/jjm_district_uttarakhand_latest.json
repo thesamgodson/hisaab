@@ -19,7 +19,7 @@
     "national_rank": 1,
     "district_name_hindi": "बागेश्वर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   },
   {
     "district": "UTTAR KASHI",
@@ -41,7 +41,7 @@
     "national_rank": 204,
     "district_name_hindi": "उत्तरकाशी",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   },
   {
     "district": "DEHRADUN",
@@ -63,7 +63,7 @@
     "national_rank": 207,
     "district_name_hindi": "देहरादून",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   },
   {
     "district": "CHAMOLI",
@@ -85,7 +85,7 @@
     "national_rank": 209,
     "district_name_hindi": "चमोली",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   },
   {
     "district": "RUDRA PRAYAG",
@@ -107,7 +107,7 @@
     "national_rank": 211,
     "district_name_hindi": "रुद्रप्रयाग",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   },
   {
     "district": "CHAMPAWAT",
@@ -129,7 +129,7 @@
     "national_rank": 218,
     "district_name_hindi": "चम्पावत",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   },
   {
     "district": "TEHRI GARHWAL",
@@ -151,7 +151,7 @@
     "national_rank": 224,
     "district_name_hindi": "तेहरी गढ़वाल",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   },
   {
     "district": "PITHORAGARH",
@@ -173,7 +173,7 @@
     "national_rank": 226,
     "district_name_hindi": "पिथोरागढ़",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   },
   {
     "district": "PAURI GARHWAL",
@@ -195,7 +195,7 @@
     "national_rank": 239,
     "district_name_hindi": "गढ़वाल",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   },
   {
     "district": "UDAM SINGH NAGAR",
@@ -217,7 +217,7 @@
     "national_rank": 252,
     "district_name_hindi": "उधम सिंह नगर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   },
   {
     "district": "HARIDWAR",
@@ -239,7 +239,7 @@
     "national_rank": 328,
     "district_name_hindi": "हरिद्वार",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   },
   {
     "district": "NAINITAL",
@@ -261,7 +261,7 @@
     "national_rank": 367,
     "district_name_hindi": "नैनीताल",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   },
   {
     "district": "ALMORA",
@@ -283,6 +283,6 @@
     "national_rank": 384,
     "district_name_hindi": "अल्मोरा",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-16T01:22:47.541364+00:00"
+    "scraped_at": "2026-11-23T02:00:29.017784+00:00"
   }
 ]
