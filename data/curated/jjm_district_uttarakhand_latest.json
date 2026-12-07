@@ -19,7 +19,7 @@
     "national_rank": 1,
     "district_name_hindi": "बागेश्वर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   },
   {
     "district": "UTTAR KASHI",
@@ -41,7 +41,7 @@
     "national_rank": 204,
     "district_name_hindi": "उत्तरकाशी",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   },
   {
     "district": "CHAMOLI",
@@ -63,7 +63,7 @@
     "national_rank": 208,
     "district_name_hindi": "चमोली",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   },
   {
     "district": "DEHRADUN",
@@ -85,7 +85,7 @@
     "national_rank": 207,
     "district_name_hindi": "देहरादून",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   },
   {
     "district": "RUDRA PRAYAG",
@@ -107,7 +107,7 @@
     "national_rank": 211,
     "district_name_hindi": "रुद्रप्रयाग",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   },
   {
     "district": "CHAMPAWAT",
@@ -115,8 +115,8 @@
     "state_code": "065",
     "fin_year": "cumulative",
     "total_households": 45086,
-    "households_with_tap": 45039,
-    "tap_connections_provided": 45039,
+    "households_with_tap": 45042,
+    "tap_connections_provided": 45042,
     "coverage_pct": 99.9,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
@@ -124,12 +124,12 @@
     "connections_pre_2019": 7069,
     "connections_2019_20": 2002,
     "connections_2020_onwards": 24654,
-    "remaining_households": 47,
+    "remaining_households": 44,
     "district_rank": 217,
-    "national_rank": 218,
+    "national_rank": 217,
     "district_name_hindi": "चम्पावत",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   },
   {
     "district": "TEHRI GARHWAL",
@@ -151,7 +151,7 @@
     "national_rank": 224,
     "district_name_hindi": "तेहरी गढ़वाल",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   },
   {
     "district": "PITHORAGARH",
@@ -173,7 +173,7 @@
     "national_rank": 226,
     "district_name_hindi": "पिथोरागढ़",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   },
   {
     "district": "PAURI GARHWAL",
@@ -191,11 +191,11 @@
     "connections_2019_20": 3043,
     "connections_2020_onwards": 65185,
     "remaining_households": 829,
-    "district_rank": 238,
-    "national_rank": 239,
+    "district_rank": 239,
+    "national_rank": 240,
     "district_name_hindi": "गढ़वाल",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   },
   {
     "district": "UDAM SINGH NAGAR",
@@ -203,21 +203,21 @@
     "state_code": "067",
     "fin_year": "cumulative",
     "total_households": 197538,
-    "households_with_tap": 195240,
-    "tap_connections_provided": 195240,
-    "coverage_pct": 98.84,
+    "households_with_tap": 195266,
+    "tap_connections_provided": 195266,
+    "coverage_pct": 98.85,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 227445,
     "connections_pre_2019": 75,
     "connections_2019_20": 3044,
     "connections_2020_onwards": 87609,
-    "remaining_households": 2298,
-    "district_rank": 252,
+    "remaining_households": 2272,
+    "district_rank": 251,
     "national_rank": 252,
     "district_name_hindi": "उधम सिंह नगर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   },
   {
     "district": "HARIDWAR",
@@ -239,7 +239,7 @@
     "national_rank": 328,
     "district_name_hindi": "हरिद्वार",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   },
   {
     "district": "NAINITAL",
@@ -257,11 +257,11 @@
     "connections_2019_20": 8053,
     "connections_2020_onwards": 32623,
     "remaining_households": 6693,
-    "district_rank": 367,
-    "national_rank": 367,
+    "district_rank": 368,
+    "national_rank": 368,
     "district_name_hindi": "नैनीताल",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   },
   {
     "district": "ALMORA",
@@ -283,6 +283,6 @@
     "national_rank": 384,
     "district_name_hindi": "अल्मोरा",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-11-30T02:57:37.406443+00:00"
+    "scraped_at": "2026-12-07T02:52:29.348118+00:00"
   }
 ]

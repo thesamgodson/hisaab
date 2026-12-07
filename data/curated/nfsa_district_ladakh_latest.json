@@ -16,7 +16,7 @@
     "phh_beneficiaries": 57799,
     "date_of_data": "02 Jun 2026",
     "source_url": "https://nfsa.gov.in/handlers/public/nfsadashboard/hndDashboardFactDetails.ashx?act=getrcdistrictcounts&random=00000000-0000-0000-0000-000000000000",
-    "scraped_at": "2026-11-30T03:25:12.066186+00:00"
+    "scraped_at": "2026-12-07T04:33:28.029021+00:00"
   },
   {
     "district": "LEH LADAKH",
@@ -35,6 +35,6 @@
     "phh_beneficiaries": 37204,
     "date_of_data": "02 Jun 2026",
     "source_url": "https://nfsa.gov.in/handlers/public/nfsadashboard/hndDashboardFactDetails.ashx?act=getrcdistrictcounts&random=00000000-0000-0000-0000-000000000000",
-    "scraped_at": "2026-11-30T03:25:12.066186+00:00"
+    "scraped_at": "2026-12-07T04:33:28.029021+00:00"
   }
 ]
