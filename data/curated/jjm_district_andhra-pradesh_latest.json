@@ -19,7 +19,7 @@
     "national_rank": 1,
     "district_name_hindi": "Annamayya",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "TIRUPATI",
@@ -41,7 +41,7 @@
     "national_rank": 1,
     "district_name_hindi": "Tirupati",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "Y.S.R.",
@@ -63,7 +63,7 @@
     "national_rank": 1,
     "district_name_hindi": "कडपा(११)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "CHITTOOR",
@@ -85,7 +85,7 @@
     "national_rank": 205,
     "district_name_hindi": "चित्तूर(१०)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "EAST GODAVARI",
@@ -103,11 +103,11 @@
     "connections_2019_20": 142010,
     "connections_2020_onwards": 313769,
     "remaining_households": 14352,
-    "district_rank": 344,
-    "national_rank": 344,
+    "district_rank": 345,
+    "national_rank": 345,
     "district_name_hindi": "ईस्ट गोदावरी(०४)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SRI POTTI SRIRAMULU NELLORE",
@@ -115,21 +115,21 @@
     "state_code": "550",
     "fin_year": "cumulative",
     "total_households": 460415,
-    "households_with_tap": 406000,
-    "tap_connections_provided": 406000,
-    "coverage_pct": 88.18,
+    "households_with_tap": 406317,
+    "tap_connections_provided": 406317,
+    "coverage_pct": 88.25,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 564443,
     "connections_pre_2019": 237344,
     "connections_2019_20": 44490,
     "connections_2020_onwards": 131177,
-    "remaining_households": 54415,
+    "remaining_households": 54098,
     "district_rank": 457,
     "national_rank": 457,
     "district_name_hindi": "नेल्लोर(०९)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SRI SATHYA SAI",
@@ -151,7 +151,7 @@
     "national_rank": 458,
     "district_name_hindi": "Sri Sathya Sai",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "KAKINADA",
@@ -159,21 +159,21 @@
     "state_code": "806",
     "fin_year": "cumulative",
     "total_households": 389205,
-    "households_with_tap": 342320,
-    "tap_connections_provided": 342320,
-    "coverage_pct": 87.95,
+    "households_with_tap": 342345,
+    "tap_connections_provided": 342345,
+    "coverage_pct": 87.96,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 0,
     "connections_pre_2019": 101973,
     "connections_2019_20": -101973,
     "connections_2020_onwards": 0,
-    "remaining_households": 46885,
+    "remaining_households": 46860,
     "district_rank": 463,
     "national_rank": 463,
     "district_name_hindi": "Kakinada",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "ELURU",
@@ -181,21 +181,21 @@
     "state_code": "808",
     "fin_year": "cumulative",
     "total_households": 479752,
-    "households_with_tap": 421382,
-    "tap_connections_provided": 421382,
-    "coverage_pct": 87.83,
+    "households_with_tap": 421464,
+    "tap_connections_provided": 421464,
+    "coverage_pct": 87.85,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 0,
     "connections_pre_2019": 256892,
     "connections_2019_20": -256892,
     "connections_2020_onwards": 0,
-    "remaining_households": 58370,
+    "remaining_households": 58288,
     "district_rank": 465,
     "national_rank": 465,
     "district_name_hindi": "Eluru",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "WEST GODAVARI",
@@ -203,21 +203,21 @@
     "state_code": "546",
     "fin_year": "cumulative",
     "total_households": 369137,
-    "households_with_tap": 311653,
-    "tap_connections_provided": 311653,
-    "coverage_pct": 84.43,
+    "households_with_tap": 311742,
+    "tap_connections_provided": 311742,
+    "coverage_pct": 84.45,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 935935,
     "connections_pre_2019": 170983,
     "connections_2019_20": 273387,
     "connections_2020_onwards": 166412,
-    "remaining_households": 57484,
+    "remaining_households": 57395,
     "district_rank": 503,
     "national_rank": 503,
     "district_name_hindi": "वेस्ट गोदावरी(०५)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "ANANTHAPURAMU",
@@ -225,21 +225,21 @@
     "state_code": "553",
     "fin_year": "cumulative",
     "total_households": 434468,
-    "households_with_tap": 366325,
-    "tap_connections_provided": 366325,
-    "coverage_pct": 84.32,
+    "households_with_tap": 366792,
+    "tap_connections_provided": 366792,
+    "coverage_pct": 84.42,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 774531,
     "connections_pre_2019": 190477,
     "connections_2019_20": 148236,
     "connections_2020_onwards": 192142,
-    "remaining_households": 68143,
+    "remaining_households": 67676,
     "district_rank": 504,
     "national_rank": 504,
     "district_name_hindi": "अनंतपुर(१२)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "DR. B.R. AMBEDKAR KONASEEMA",
@@ -247,21 +247,21 @@
     "state_code": "807",
     "fin_year": "cumulative",
     "total_households": 402434,
-    "households_with_tap": 333317,
-    "tap_connections_provided": 333317,
-    "coverage_pct": 82.83,
+    "households_with_tap": 333468,
+    "tap_connections_provided": 333468,
+    "coverage_pct": 82.86,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 0,
     "connections_pre_2019": 58474,
     "connections_2019_20": -58474,
     "connections_2020_onwards": 0,
-    "remaining_households": 69117,
+    "remaining_households": 68966,
     "district_rank": 517,
     "national_rank": 517,
     "district_name_hindi": "Dr. B.R. Ambedkar Konaseema",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "NANDYAL",
@@ -269,21 +269,21 @@
     "state_code": "815",
     "fin_year": "cumulative",
     "total_households": 346130,
-    "households_with_tap": 269011,
-    "tap_connections_provided": 269011,
-    "coverage_pct": 77.72,
+    "households_with_tap": 269144,
+    "tap_connections_provided": 269144,
+    "coverage_pct": 77.76,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 0,
     "connections_pre_2019": 122973,
     "connections_2019_20": -122973,
     "connections_2020_onwards": 0,
-    "remaining_households": 77119,
+    "remaining_households": 76986,
     "district_rank": 566,
     "national_rank": 566,
     "district_name_hindi": "Nandyal",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "ANAKAPALLI",
@@ -291,21 +291,21 @@
     "state_code": "804",
     "fin_year": "cumulative",
     "total_households": 417489,
-    "households_with_tap": 312510,
-    "tap_connections_provided": 312510,
-    "coverage_pct": 74.86,
+    "households_with_tap": 313109,
+    "tap_connections_provided": 313109,
+    "coverage_pct": 75.0,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 0,
     "connections_pre_2019": 67359,
     "connections_2019_20": -67359,
     "connections_2020_onwards": 0,
-    "remaining_households": 104979,
-    "district_rank": 587,
-    "national_rank": 587,
+    "remaining_households": 104380,
+    "district_rank": 585,
+    "national_rank": 585,
     "district_name_hindi": "Anakapalli",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "PARVATHIPURAM MANYAM",
@@ -327,7 +327,7 @@
     "national_rank": 590,
     "district_name_hindi": "Parvathipuram Manyam",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "KURNOOL",
@@ -335,21 +335,21 @@
     "state_code": "552",
     "fin_year": "cumulative",
     "total_households": 345790,
-    "households_with_tap": 247418,
-    "tap_connections_provided": 247418,
-    "coverage_pct": 71.55,
+    "households_with_tap": 247565,
+    "tap_connections_provided": 247565,
+    "coverage_pct": 71.59,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 702308,
     "connections_pre_2019": 90710,
     "connections_2019_20": 122973,
     "connections_2020_onwards": 131173,
-    "remaining_households": 98372,
-    "district_rank": 608,
-    "national_rank": 608,
+    "remaining_households": 98225,
+    "district_rank": 609,
+    "national_rank": 609,
     "district_name_hindi": "कुरनूल(१३)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "VIZIANAGARAM",
@@ -357,21 +357,21 @@
     "state_code": "543",
     "fin_year": "cumulative",
     "total_households": 444171,
-    "households_with_tap": 317284,
-    "tap_connections_provided": 317284,
-    "coverage_pct": 71.43,
+    "households_with_tap": 317394,
+    "tap_connections_provided": 317394,
+    "coverage_pct": 71.46,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 509124,
     "connections_pre_2019": 13692,
     "connections_2019_20": 4378,
     "connections_2020_onwards": 242079,
-    "remaining_households": 126887,
+    "remaining_households": 126777,
     "district_rank": 610,
     "national_rank": 610,
     "district_name_hindi": "विज़ियनगरम(०२)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "VISAKHAPATNAM",
@@ -379,21 +379,21 @@
     "state_code": "544",
     "fin_year": "cumulative",
     "total_households": 59338,
-    "households_with_tap": 42090,
-    "tap_connections_provided": 42090,
-    "coverage_pct": 70.93,
+    "households_with_tap": 42191,
+    "tap_connections_provided": 42191,
+    "coverage_pct": 71.1,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 604651,
     "connections_pre_2019": 10395,
     "connections_2019_20": 80341,
     "connections_2020_onwards": 173245,
-    "remaining_households": 17248,
-    "district_rank": 614,
-    "national_rank": 614,
+    "remaining_households": 17147,
+    "district_rank": 612,
+    "national_rank": 612,
     "district_name_hindi": "विशाखापटनम(०३)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "PRAKASAM",
@@ -415,7 +415,7 @@
     "national_rank": 615,
     "district_name_hindi": "प्रकाशम्(०८)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "GUNTUR",
@@ -437,7 +437,7 @@
     "national_rank": 632,
     "district_name_hindi": "गुंटूर(०७)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "ALLURI SITHARAMA RAJU",
@@ -459,7 +459,7 @@
     "national_rank": 662,
     "district_name_hindi": "Alluri Sitharama Raju",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "NTR",
@@ -467,8 +467,8 @@
     "state_code": "809",
     "fin_year": "cumulative",
     "total_households": 267874,
-    "households_with_tap": 164013,
-    "tap_connections_provided": 164013,
+    "households_with_tap": 164014,
+    "tap_connections_provided": 164014,
     "coverage_pct": 61.23,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
@@ -476,12 +476,12 @@
     "connections_pre_2019": 77226,
     "connections_2019_20": -77226,
     "connections_2020_onwards": 0,
-    "remaining_households": 103861,
-    "district_rank": 667,
-    "national_rank": 667,
+    "remaining_households": 103860,
+    "district_rank": 668,
+    "national_rank": 668,
     "district_name_hindi": "Ntr",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "KRISHNA",
@@ -499,11 +499,11 @@
     "connections_2019_20": 148718,
     "connections_2020_onwards": 161018,
     "remaining_households": 152413,
-    "district_rank": 673,
-    "national_rank": 673,
+    "district_rank": 674,
+    "national_rank": 674,
     "district_name_hindi": "कृष्णा(०६)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SRIKAKULAM",
@@ -511,21 +511,21 @@
     "state_code": "542",
     "fin_year": "cumulative",
     "total_households": 535764,
-    "households_with_tap": 262157,
-    "tap_connections_provided": 262157,
-    "coverage_pct": 48.93,
+    "households_with_tap": 262429,
+    "tap_connections_provided": 262429,
+    "coverage_pct": 48.98,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 603998,
     "connections_pre_2019": 13995,
     "connections_2019_20": 2990,
     "connections_2020_onwards": 125218,
-    "remaining_households": 273607,
+    "remaining_households": 273335,
     "district_rank": 707,
     "national_rank": 707,
     "district_name_hindi": "श्रीकाकुलम(०१)",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "BAPATLA",
@@ -533,21 +533,21 @@
     "state_code": "810",
     "fin_year": "cumulative",
     "total_households": 364788,
-    "households_with_tap": 165530,
-    "tap_connections_provided": 165530,
-    "coverage_pct": 45.38,
+    "households_with_tap": 165823,
+    "tap_connections_provided": 165823,
+    "coverage_pct": 45.46,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 0,
     "connections_pre_2019": 72292,
     "connections_2019_20": -72292,
     "connections_2020_onwards": 0,
-    "remaining_households": 199258,
+    "remaining_households": 198965,
     "district_rank": 718,
     "national_rank": 718,
     "district_name_hindi": "Bapatla",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "PALNADU",
@@ -565,10 +565,10 @@
     "connections_2019_20": -58166,
     "connections_2020_onwards": 0,
     "remaining_households": 270933,
-    "district_rank": 736,
-    "national_rank": 736,
+    "district_rank": 737,
+    "national_rank": 737,
     "district_name_hindi": "Palnadu",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   }
 ]

@@ -19,7 +19,7 @@
     "national_rank": 1,
     "district_name_hindi": "बुरहानपुर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "NIWARI",
@@ -41,7 +41,7 @@
     "national_rank": 1,
     "district_name_hindi": "Niwari",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "INDORE",
@@ -63,7 +63,7 @@
     "national_rank": 212,
     "district_name_hindi": "इंदौर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "BALAGHAT",
@@ -85,7 +85,7 @@
     "national_rank": 236,
     "district_name_hindi": "बालाघाट",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "HARDA",
@@ -103,11 +103,11 @@
     "connections_2019_20": 2628,
     "connections_2020_onwards": 37404,
     "remaining_households": 718,
-    "district_rank": 239,
+    "district_rank": 240,
     "national_rank": 240,
     "district_name_hindi": "हरदा",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "DATIA",
@@ -115,21 +115,21 @@
     "state_code": "422",
     "fin_year": "cumulative",
     "total_households": 105630,
-    "households_with_tap": 103536,
-    "tap_connections_provided": 103536,
-    "coverage_pct": 98.02,
+    "households_with_tap": 103572,
+    "tap_connections_provided": 103572,
+    "coverage_pct": 98.05,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 128543,
     "connections_pre_2019": 9073,
     "connections_2019_20": 13410,
     "connections_2020_onwards": 41945,
-    "remaining_households": 2094,
+    "remaining_households": 2058,
     "district_rank": 312,
-    "national_rank": 312,
+    "national_rank": 313,
     "district_name_hindi": "दतिया",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "NARMADAPURAM",
@@ -147,11 +147,11 @@
     "connections_2019_20": 9489,
     "connections_2020_onwards": 56114,
     "remaining_households": 4057,
-    "district_rank": 316,
-    "national_rank": 316,
+    "district_rank": 318,
+    "national_rank": 318,
     "district_name_hindi": "होशंगाबाद",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "NARSIMHAPUR",
@@ -173,7 +173,7 @@
     "national_rank": 356,
     "district_name_hindi": "नरसिंहपुर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "GWALIOR",
@@ -195,7 +195,7 @@
     "national_rank": 357,
     "district_name_hindi": "ग्वालियर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "BETUL",
@@ -213,11 +213,11 @@
     "connections_2019_20": 7855,
     "connections_2020_onwards": 83595,
     "remaining_households": 14939,
-    "district_rank": 364,
-    "national_rank": 364,
+    "district_rank": 365,
+    "national_rank": 365,
     "district_name_hindi": "बेतुल",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "JHABUA",
@@ -235,11 +235,11 @@
     "connections_2019_20": 2171,
     "connections_2020_onwards": 48706,
     "remaining_households": 12945,
-    "district_rank": 375,
-    "national_rank": 375,
+    "district_rank": 376,
+    "national_rank": 376,
     "district_name_hindi": "झाबुआ",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "ANUPPUR",
@@ -247,8 +247,8 @@
     "state_code": "461",
     "fin_year": "cumulative",
     "total_households": 124937,
-    "households_with_tap": 116342,
-    "tap_connections_provided": 116342,
+    "households_with_tap": 116344,
+    "tap_connections_provided": 116344,
     "coverage_pct": 93.12,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
@@ -256,12 +256,12 @@
     "connections_pre_2019": 11362,
     "connections_2019_20": 7346,
     "connections_2020_onwards": 36530,
-    "remaining_households": 8595,
+    "remaining_households": 8593,
     "district_rank": 379,
     "national_rank": 380,
     "district_name_hindi": "अनुपपुर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "RAJGARH",
@@ -283,29 +283,29 @@
     "national_rank": 381,
     "district_name_hindi": "राजगढ़",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "KATNI",
     "state": "Madhya Pradesh",
     "state_code": "450",
     "fin_year": "cumulative",
-    "total_households": 211919,
-    "households_with_tap": 196383,
-    "tap_connections_provided": 196383,
-    "coverage_pct": 92.67,
+    "total_households": 211878,
+    "households_with_tap": 196385,
+    "tap_connections_provided": 196385,
+    "coverage_pct": 92.69,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 253755,
     "connections_pre_2019": 25246,
     "connections_2019_20": 1516,
     "connections_2020_onwards": 73718,
-    "remaining_households": 15536,
-    "district_rank": 387,
+    "remaining_households": 15493,
+    "district_rank": 386,
     "national_rank": 387,
     "district_name_hindi": "कटनी",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "KHARGONE (WEST NIMAR)",
@@ -323,11 +323,11 @@
     "connections_2019_20": 63865,
     "connections_2020_onwards": 85631,
     "remaining_households": 31688,
-    "district_rank": 419,
+    "district_rank": 420,
     "national_rank": 420,
     "district_name_hindi": "खरगोन",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "MORENA",
@@ -349,7 +349,7 @@
     "national_rank": 423,
     "district_name_hindi": "मोरेना",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "CHHINDWARA",
@@ -371,7 +371,7 @@
     "national_rank": 439,
     "district_name_hindi": "छिंदवाड़ा",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "BHIND",
@@ -379,21 +379,21 @@
     "state_code": "420",
     "fin_year": "cumulative",
     "total_households": 252653,
-    "households_with_tap": 222495,
-    "tap_connections_provided": 222495,
-    "coverage_pct": 88.06,
+    "households_with_tap": 222524,
+    "tap_connections_provided": 222524,
+    "coverage_pct": 88.08,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 229873,
     "connections_pre_2019": 12540,
     "connections_2019_20": 3742,
     "connections_2020_onwards": 55375,
-    "remaining_households": 30158,
+    "remaining_households": 30129,
     "district_rank": 460,
     "national_rank": 460,
     "district_name_hindi": "भिंड",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "KHANDWA (EAST NIMAR)",
@@ -415,7 +415,7 @@
     "national_rank": 472,
     "district_name_hindi": "खंडवा",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "UMARIA",
@@ -433,11 +433,11 @@
     "connections_2019_20": 4675,
     "connections_2020_onwards": 42610,
     "remaining_households": 13520,
-    "district_rank": 479,
-    "national_rank": 479,
+    "district_rank": 480,
+    "national_rank": 480,
     "district_name_hindi": "उमरिया",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "BHOPAL",
@@ -459,7 +459,7 @@
     "national_rank": 509,
     "district_name_hindi": "भोपाल",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "DEWAS",
@@ -481,7 +481,7 @@
     "national_rank": 515,
     "district_name_hindi": "देवास",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "RAISEN",
@@ -503,7 +503,7 @@
     "national_rank": 519,
     "district_name_hindi": "रायसेन",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "MANDLA",
@@ -525,7 +525,7 @@
     "national_rank": 524,
     "district_name_hindi": "मंडला",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SHAHDOL",
@@ -533,21 +533,21 @@
     "state_code": "460",
     "fin_year": "cumulative",
     "total_households": 200128,
-    "households_with_tap": 163810,
-    "tap_connections_provided": 163810,
-    "coverage_pct": 81.85,
+    "households_with_tap": 163834,
+    "tap_connections_provided": 163834,
+    "coverage_pct": 81.87,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 203242,
     "connections_pre_2019": 12990,
     "connections_2019_20": 1760,
     "connections_2020_onwards": 50599,
-    "remaining_households": 36318,
-    "district_rank": 529,
-    "national_rank": 529,
+    "remaining_households": 36294,
+    "district_rank": 530,
+    "national_rank": 530,
     "district_name_hindi": "शहडोल",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "UJJAIN",
@@ -569,7 +569,7 @@
     "national_rank": 535,
     "district_name_hindi": "उज्जैन",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "DHAR",
@@ -587,11 +587,11 @@
     "connections_2019_20": 26333,
     "connections_2020_onwards": 136793,
     "remaining_households": 75215,
-    "district_rank": 542,
-    "national_rank": 542,
+    "district_rank": 543,
+    "national_rank": 543,
     "district_name_hindi": "धार",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SEONI",
@@ -599,8 +599,8 @@
     "state_code": "456",
     "fin_year": "cumulative",
     "total_households": 264958,
-    "households_with_tap": 212967,
-    "tap_connections_provided": 212967,
+    "households_with_tap": 212981,
+    "tap_connections_provided": 212981,
     "coverage_pct": 80.38,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
@@ -608,34 +608,34 @@
     "connections_pre_2019": 43647,
     "connections_2019_20": 3033,
     "connections_2020_onwards": 65632,
-    "remaining_households": 51991,
-    "district_rank": 543,
-    "national_rank": 543,
+    "remaining_households": 51977,
+    "district_rank": 544,
+    "national_rank": 544,
     "district_name_hindi": "सोनी",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "DAMOH",
     "state": "Madhya Pradesh",
     "state_code": "428",
     "fin_year": "cumulative",
-    "total_households": 217844,
-    "households_with_tap": 165799,
-    "tap_connections_provided": 165799,
-    "coverage_pct": 76.11,
+    "total_households": 217744,
+    "households_with_tap": 165877,
+    "tap_connections_provided": 165877,
+    "coverage_pct": 76.18,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 274044,
     "connections_pre_2019": 16460,
     "connections_2019_20": 3008,
     "connections_2020_onwards": 64419,
-    "remaining_households": 52045,
+    "remaining_households": 51867,
     "district_rank": 577,
     "national_rank": 577,
     "district_name_hindi": "दमोह",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SHEOPUR",
@@ -653,11 +653,11 @@
     "connections_2019_20": 6880,
     "connections_2020_onwards": 45829,
     "remaining_households": 40326,
-    "district_rank": 586,
-    "national_rank": 586,
+    "district_rank": 588,
+    "national_rank": 588,
     "district_name_hindi": "शेओपुर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SAGAR",
@@ -665,21 +665,21 @@
     "state_code": "427",
     "fin_year": "cumulative",
     "total_households": 331861,
-    "households_with_tap": 239906,
-    "tap_connections_provided": 239906,
-    "coverage_pct": 72.29,
+    "households_with_tap": 239998,
+    "tap_connections_provided": 239998,
+    "coverage_pct": 72.32,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 382043,
     "connections_pre_2019": 28227,
     "connections_2019_20": 7770,
     "connections_2020_onwards": 68568,
-    "remaining_households": 91955,
+    "remaining_households": 91863,
     "district_rank": 604,
     "national_rank": 604,
     "district_name_hindi": "सागर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "DINDORI",
@@ -701,7 +701,7 @@
     "national_rank": 617,
     "district_name_hindi": "डिंडोरी",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "BARWANI",
@@ -723,7 +723,7 @@
     "national_rank": 621,
     "district_name_hindi": "बरवानी",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "JABALPUR",
@@ -745,7 +745,7 @@
     "national_rank": 622,
     "district_name_hindi": "जबलपुर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "TIKAMGARH",
@@ -767,7 +767,7 @@
     "national_rank": 624,
     "district_name_hindi": "टीकमगढ़",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "AGAR-MALWA",
@@ -789,7 +789,7 @@
     "national_rank": 625,
     "district_name_hindi": "अगर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "RATLAM",
@@ -807,18 +807,18 @@
     "connections_2019_20": 6452,
     "connections_2020_onwards": 51552,
     "remaining_households": 83354,
-    "district_rank": 635,
-    "national_rank": 635,
+    "district_rank": 637,
+    "national_rank": 637,
     "district_name_hindi": "रतलाम",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "VIDISHA",
     "state": "Madhya Pradesh",
     "state_code": "443",
     "fin_year": "cumulative",
-    "total_households": 229399,
+    "total_households": 229397,
     "households_with_tap": 153106,
     "tap_connections_provided": 153106,
     "coverage_pct": 66.74,
@@ -828,12 +828,12 @@
     "connections_pre_2019": 23013,
     "connections_2019_20": 5076,
     "connections_2020_onwards": 73994,
-    "remaining_households": 76293,
+    "remaining_households": 76291,
     "district_rank": 645,
     "national_rank": 645,
     "district_name_hindi": "विदिशा",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "MANDSAUR",
@@ -855,7 +855,7 @@
     "national_rank": 659,
     "district_name_hindi": "मंदसौर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SHAJAPUR",
@@ -873,11 +873,11 @@
     "connections_2019_20": 3778,
     "connections_2020_onwards": 38467,
     "remaining_households": 70092,
-    "district_rank": 675,
-    "national_rank": 675,
+    "district_rank": 676,
+    "national_rank": 676,
     "district_name_hindi": "शाजापुर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "GUNA",
@@ -899,7 +899,7 @@
     "national_rank": 679,
     "district_name_hindi": "गुना",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "NEEMUCH",
@@ -921,29 +921,29 @@
     "national_rank": 684,
     "district_name_hindi": "नीमच",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SEHORE",
     "state": "Madhya Pradesh",
     "state_code": "445",
     "fin_year": "cumulative",
-    "total_households": 224537,
+    "total_households": 224368,
     "households_with_tap": 128148,
     "tap_connections_provided": 128148,
-    "coverage_pct": 57.07,
+    "coverage_pct": 57.12,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 214777,
     "connections_pre_2019": 18408,
     "connections_2019_20": 19551,
     "connections_2020_onwards": 65608,
-    "remaining_households": 96389,
+    "remaining_households": 96220,
     "district_rank": 686,
     "national_rank": 686,
     "district_name_hindi": "सेहोरे",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SIDHI",
@@ -951,43 +951,43 @@
     "state_code": "462",
     "fin_year": "cumulative",
     "total_households": 191642,
-    "households_with_tap": 101943,
-    "tap_connections_provided": 101943,
-    "coverage_pct": 53.19,
+    "households_with_tap": 101986,
+    "tap_connections_provided": 101986,
+    "coverage_pct": 53.22,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 219195,
     "connections_pre_2019": 17446,
     "connections_2019_20": 3612,
     "connections_2020_onwards": 38380,
-    "remaining_households": 89699,
+    "remaining_households": 89656,
     "district_rank": 695,
     "national_rank": 695,
     "district_name_hindi": "सीधी",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SHIVPURI",
     "state": "Madhya Pradesh",
     "state_code": "423",
     "fin_year": "cumulative",
-    "total_households": 320680,
-    "households_with_tap": 169347,
-    "tap_connections_provided": 169347,
-    "coverage_pct": 52.81,
+    "total_households": 320667,
+    "households_with_tap": 169481,
+    "tap_connections_provided": 169481,
+    "coverage_pct": 52.85,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 294422,
     "connections_pre_2019": 17402,
     "connections_2019_20": 4347,
     "connections_2020_onwards": 68842,
-    "remaining_households": 151333,
+    "remaining_households": 151186,
     "district_rank": 698,
     "national_rank": 698,
     "district_name_hindi": "शिवपुरी",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "REWA",
@@ -995,21 +995,21 @@
     "state_code": "430",
     "fin_year": "cumulative",
     "total_households": 393536,
-    "households_with_tap": 207719,
-    "tap_connections_provided": 207719,
-    "coverage_pct": 52.78,
+    "households_with_tap": 207751,
+    "tap_connections_provided": 207751,
+    "coverage_pct": 52.79,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 448350,
     "connections_pre_2019": 32626,
     "connections_2019_20": 12599,
     "connections_2020_onwards": 87305,
-    "remaining_households": 185817,
+    "remaining_households": 185785,
     "district_rank": 699,
     "national_rank": 699,
     "district_name_hindi": "रेवा",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "ASHOKNAGAR",
@@ -1031,7 +1031,7 @@
     "national_rank": 715,
     "district_name_hindi": "अशोकनगर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "PANNA",
@@ -1053,7 +1053,7 @@
     "national_rank": 717,
     "district_name_hindi": "पन्ना",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "CHHATARPUR",
@@ -1075,7 +1075,7 @@
     "national_rank": 723,
     "district_name_hindi": "छतरपुर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "ALIRAJPUR",
@@ -1097,7 +1097,7 @@
     "national_rank": 724,
     "district_name_hindi": "अलीराजपुर",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SATNA",
@@ -1105,21 +1105,21 @@
     "state_code": "429",
     "fin_year": "cumulative",
     "total_households": 374070,
-    "households_with_tap": 158496,
-    "tap_connections_provided": 158496,
-    "coverage_pct": 42.37,
+    "households_with_tap": 158637,
+    "tap_connections_provided": 158637,
+    "coverage_pct": 42.41,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 375376,
     "connections_pre_2019": 10919,
     "connections_2019_20": 7461,
     "connections_2020_onwards": 58572,
-    "remaining_households": 215574,
+    "remaining_households": 215433,
     "district_rank": 725,
     "national_rank": 725,
     "district_name_hindi": "सतना",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SINGRAULI",
@@ -1141,6 +1141,6 @@
     "national_rank": 726,
     "district_name_hindi": "सिंगरौली",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   }
 ]

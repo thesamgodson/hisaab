@@ -19,7 +19,7 @@
     "national_rank": 371,
     "district_name_hindi": "वेस्ट त्रिपुरा",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "UNAKOTI",
@@ -41,7 +41,7 @@
     "national_rank": 437,
     "district_name_hindi": "UNAKOTI",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "KHOWAI",
@@ -59,11 +59,11 @@
     "connections_2019_20": 4094,
     "connections_2020_onwards": 31198,
     "remaining_households": 9180,
-    "district_rank": 467,
-    "national_rank": 467,
+    "district_rank": 468,
+    "national_rank": 468,
     "district_name_hindi": "KHOWAI",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SEPAHIJALA",
@@ -85,7 +85,7 @@
     "national_rank": 470,
     "district_name_hindi": "SEPAHIJALA",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "NORTH TRIPURA",
@@ -107,7 +107,7 @@
     "national_rank": 489,
     "district_name_hindi": "NORTH TRIPURA",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "GOMATI",
@@ -115,21 +115,21 @@
     "state_code": "709",
     "fin_year": "cumulative",
     "total_households": 107189,
-    "households_with_tap": 91473,
-    "tap_connections_provided": 91473,
-    "coverage_pct": 85.34,
+    "households_with_tap": 91488,
+    "tap_connections_provided": 91488,
+    "coverage_pct": 85.35,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 101508,
     "connections_pre_2019": 3597,
     "connections_2019_20": 4588,
     "connections_2020_onwards": 46362,
-    "remaining_households": 15716,
+    "remaining_households": 15701,
     "district_rank": 494,
     "national_rank": 494,
     "district_name_hindi": "GOMATI",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "SOUTH TRIPURA",
@@ -137,21 +137,21 @@
     "state_code": "290",
     "fin_year": "cumulative",
     "total_households": 107925,
-    "households_with_tap": 89988,
-    "tap_connections_provided": 89988,
-    "coverage_pct": 83.38,
+    "households_with_tap": 90000,
+    "tap_connections_provided": 90000,
+    "coverage_pct": 83.39,
     "funds_released_lakhs": 0,
     "funds_utilized_lakhs": 0,
     "hh_as_of_2019": 98944,
     "connections_pre_2019": 2672,
     "connections_2019_20": 4887,
     "connections_2020_onwards": 44010,
-    "remaining_households": 17937,
+    "remaining_households": 17925,
     "district_rank": 514,
     "national_rank": 514,
     "district_name_hindi": "SOUTH TRIPURA",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   },
   {
     "district": "DHALAI",
@@ -173,6 +173,6 @@
     "national_rank": 525,
     "district_name_hindi": "DHALAI  ",
     "source_url": "https://ejalshakti.gov.in/jjmreport/JJMDistrictView.aspx",
-    "scraped_at": "2026-12-14T09:44:21.690805+00:00"
+    "scraped_at": "2026-12-21T00:47:30.298664+00:00"
   }
 ]
